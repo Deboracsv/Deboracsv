@@ -32,8 +32,8 @@ Olá! Sou estudante de programação e estou desenvolvendo minhas habilidades em
 ## 💻 Meus projetos
 
 ### ☕ Java
-- [Sistema de Agendamento](https://github.com/Deboracsv/Sistema-Agendamento-Java)
-  - Sistema de gerenciamento de consultas médicas desenvolvido em Java com POO.
+- [Sistema de Agendamento](https://github.com/Deboracsv/SistemaAgendamento)
+  - Sistema de gerenciamento integrando banco de dados.
 
 ### 🌐 Desenvolvimento Web
 - [Meu primeiro projeto HTML e CSS](https://github.com/Deboracsv/src)
